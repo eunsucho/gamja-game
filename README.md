@@ -1,10 +1,36 @@
+<a href="https://eunsucho.github.io/gamja-game/"><img src="assets/share.jpg" alt="감자 취업시켜줘!! 공고 속 진짜 할 일을 받아치는 타자 게임" width="100%"></a>
+
 # 감자 취업시켜줘!!
 
-**플레이:** https://eunsucho.github.io/gamja-game/ · **수업 학습지:** https://eunsucho.github.io/gamja-game/worksheet/
+[![지금 플레이](https://img.shields.io/badge/%EC%A7%80%EA%B8%88_%ED%94%8C%EB%A0%88%EC%9D%B4-PC%20%C2%B7%20%EB%AA%A8%EB%B0%94%EC%9D%BC-4CAF50?style=for-the-badge)](https://eunsucho.github.io/gamja-game/)
+[![수업 학습지](https://img.shields.io/badge/%EC%88%98%EC%97%85_%ED%95%99%EC%8A%B5%EC%A7%80-%EC%9B%B9%20%C2%B7%20%EC%9D%B8%EC%87%84-F5B700?style=for-the-badge)](https://eunsucho.github.io/gamja-game/worksheet/)
 
 취준생 감자가 되어 채용공고 속 **진짜 업무**를 받아치는 타자 게임이에요. 한컴타자 '산성비' 오마주.
 어떤 업무를 사람들이 실제로 AI에게 많이 맡기는지는 **Anthropic Economic Index** 기록을 따라요.
 성균관대 사회공헌 팀 TAG 진로교육 프로젝트의 Track 2(대학생 대상)입니다.
+
+> 같은 직무 안에서도 AI가 많이 맡는 일과 사람이 계속 맡는 일은 달라요. 공고 속 업무를 직접 쳐 보면서 그 차이를 느끼는 게임이에요.
+
+<table>
+  <tr>
+    <td width="25%"><img src="docs/images/gamja-title.jpg" alt="타이틀 화면. 넥타이를 맨 감자가 감자그룹 본사 앞에 서 있다"></td>
+    <td width="25%"><img src="docs/images/gamja-lobby.jpg" alt="분야 탭과 공고 목록이 있는 로비 화면"></td>
+    <td width="25%"><img src="docs/images/gamja-words.jpg" alt="내가 입력, AI가 가져감, 치지 마 세 종류의 업무 단어 안내"></td>
+    <td width="25%"><img src="docs/images/gamja-play.jpg" alt="감자와 AI 동기가 함께 있는 플레이 화면"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>타이틀.</b> 2026 하반기 감자그룹 공채</td>
+    <td valign="top"><b>로비.</b> 7개 분야, 공고 14개</td>
+    <td valign="top"><b>업무 단어 3종류.</b> 칠 것, AI에게 넘어갈 것, 치면 안 되는 것</td>
+    <td valign="top"><b>플레이.</b> 옆자리 AI 동기가 일을 가져가요</td>
+  </tr>
+</table>
+
+## 목차
+
+- 플레이: [어떻게 하는 게임인가요](#어떻게-하는-게임인가요) · [플레이 방식 두 가지](#플레이-방식-두-가지) · [화면 흐름](#화면-흐름) · [수업 학습지](#수업-학습지)
+- 만든 방법: [기술과 구성](#기술과-구성) · [폴더 구조](#폴더-구조) · [로컬에서 실행](#로컬에서-실행) · [콘텐츠 채우기](#콘텐츠-채우기) · [GitHub Pages 배포](#github-pages-배포) · [AEI 수치가 없을 때](#aei-수치가-없을-때)
+- [출처 표기](#출처-표기) · [만든 사람](#만든-사람) · [할 일](#할-일)
 
 ## 어떻게 하는 게임인가요
 
@@ -47,6 +73,16 @@
 - 웹: 눌러서 풀고, 'AI 기록과 비교하기'로 AEI 수치를 확인해요. 인쇄도 돼요.
 - 원본 파일: `worksheet/aei_lesson_worksheet.docx`
 - 그래픽 디자이너 4번('인쇄용 디지털 파일을 준비한다')은 정답지에 수치가 없어 '정답지 확인'으로 표시돼요.
+
+## 기술과 구성
+
+| 영역 | 내용 |
+| --- | --- |
+| 게임 | 빌드 없는 HTML · CSS · JavaScript, 홈 화면에 추가되는 PWA(`manifest.webmanifest`, `sw.js`) |
+| 콘텐츠 | Python 파이프라인: 공고 원문 모으기 → 확인표 → 사람이 검수 → 게임 데이터 빌드 |
+| 판정 | Anthropic Economic Index와 O*NET 업무 단위(DWA)로 업무마다 O · X · □ 판정 |
+| 점검 | `tools/check_site.py`로 데이터, 그림 경로, 실제 회사명 노출, 원문 업로드 여부를 배포 전에 확인 |
+| 배포 | GitHub Pages |
 
 ## 폴더 구조
 
@@ -137,6 +173,10 @@ py pipeline/build.py                                               # 4 게임 �
 - 공고와 회사(감자그룹)는 실제 공고를 각색한 가상 콘텐츠입니다.
 - 글꼴: 넥슨 메이플스토리체 (`assets/fonts`, 무료 글꼴)
 - 그림: Canva AI(배경·감자극장·캐릭터), Figma AI(로고·아이템·버튼·옷·카드 등). 어느 도구·프롬프트로 만들었는지 `design/assets.json`에 적어 두었어요.
+
+## 만든 사람
+
+[조은수 (eunsucho)](https://github.com/eunsucho) · 기획, 게임 개발, 콘텐츠 파이프라인, 학습지 웹 버전
 
 ## 할 일
 
