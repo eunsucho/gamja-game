@@ -1,4 +1,4 @@
-<a href="https://eunsucho.github.io/gamja-game/"><img src="assets/share.jpg" alt="감자 취업시켜줘!! 공고 속 진짜 할 일을 받아치는 타자 게임" width="100%"></a>
+<a href="https://eunsucho.github.io/gamja-game/"><img src="docs/images/banner.jpg" alt="감자 취업시켜줘!! 공고 속 진짜 할 일을 받아치는 타자 게임" width="100%"></a>
 
 # 감자 취업시켜줘!!
 
@@ -26,8 +26,32 @@
   </tr>
 </table>
 
+## 왜 만들었나
+
+성균관대 사회공헌 팀 TAG의 진로교육 프로젝트 결과 발표에서 가져온 장표예요.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/deck-problem.jpg" alt="전공 부적합 50.1%, AI로 인한 일자리 불안 68%를 보여 주는 장표"></td>
+    <td width="50%"><img src="docs/images/deck-approach.jpg" alt="찾아가는 AI 진로 수업과 채용공고 해독 웹게임, 두 과업을 설명하는 장표"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>문제.</b> 청년 2명 중 1명은 전공과 일자리가 맞지 않고, 10명 중 7명은 희망 직무가 AI로 줄어들 것이라 걱정해요.</td>
+    <td valign="top"><b>방향.</b> 고등학생에게는 찾아가는 수업을, 대학생에게는 채용공고를 읽는 이 게임을 만들었어요.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/deck-result.jpg" alt="수업 전후 설문 결과. 직무 기준으로 진로를 생각하는 학생이 27%에서 100%로 늘었다"></td>
+    <td width="50%"><img src="docs/images/deck-game.jpg" alt="취업 준비 때에야 공고를 처음 읽는 문제와, 게임으로 읽는 시점을 앞당기는 구상"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>수업 결과.</b> 진로를 직무 기준으로 생각한다는 학생이 27%에서 100%로 늘었고, AI로 인한 일자리 걱정은 73%에서 27%로 줄었어요.</td>
+    <td valign="top"><b>게임 기획.</b> 공고는 취업 준비 때에야 처음 읽어요. 그 시점을 게임으로 앞당겼어요.</td>
+  </tr>
+</table>
+
 ## 목차
 
+- [왜 만들었나](#왜-만들었나)
 - 플레이: [어떻게 하는 게임인가요](#어떻게-하는-게임인가요) · [플레이 방식 두 가지](#플레이-방식-두-가지) · [화면 흐름](#화면-흐름) · [수업 학습지](#수업-학습지)
 - 만든 방법: [기술과 구성](#기술과-구성) · [폴더 구조](#폴더-구조) · [로컬에서 실행](#로컬에서-실행) · [콘텐츠 채우기](#콘텐츠-채우기) · [GitHub Pages 배포](#github-pages-배포) · [AEI 수치가 없을 때](#aei-수치가-없을-때)
 - [출처 표기](#출처-표기) · [만든 사람](#만든-사람) · [할 일](#할-일)
